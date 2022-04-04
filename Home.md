@@ -21,6 +21,9 @@
 
 [øvelse 5](https://user-images.githubusercontent.com/97758101/161504659-473f886c-753c-4f05-b129-d12fa8c2be0c.png)
 
+[øvelse 6](https://user-images.githubusercontent.com/97758101/161508497-8a31350e-8820-42eb-84e7-efbdc4cf1fe3.png)
+
+
 
 ***
 
