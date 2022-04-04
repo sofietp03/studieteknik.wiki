@@ -23,6 +23,8 @@
 
 [øvelse 6](https://user-images.githubusercontent.com/97758101/161508497-8a31350e-8820-42eb-84e7-efbdc4cf1fe3.png)
 
+[øvelse 7](https://github.com/sofietp03/studieteknik/blob/main/%C3%B8velse%207.png)
+
 
 
 ***
