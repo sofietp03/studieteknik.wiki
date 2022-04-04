@@ -13,7 +13,7 @@
 
 [øvelse 1] (https://github.com/sofietp03/studieteknik/blob/main/%C3%B8velse1.png)
 
-[øvelse 2] (
+[øvelse 2] (https://github.com/sofietp03/studieteknik/blob/main/%C3%B8velse2.png)
 ***
 
 
