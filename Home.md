@@ -17,6 +17,8 @@
 
 [øvelse 3](https://github.com/sofietp03/studieteknik/blob/main/%C3%B8velse%203.png)
 
+[øvelse 4] (https://github.com/sofietp03/studieteknik/blob/main/%C3%B8velse%204.png)
+
 ***
 
 
