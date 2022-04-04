@@ -19,6 +19,9 @@
 
 [øvelse 4](https://github.com/sofietp03/studieteknik/blob/main/%C3%B8velse%204.png)
 
+[øvelse 5](https://user-images.githubusercontent.com/97758101/161504659-473f886c-753c-4f05-b129-d12fa8c2be0c.png)
+
+
 ***
 
 
