@@ -37,7 +37,7 @@
 ***
 
 ### planlægning
-[planlæggning](https://github.com/sofietp03/studieteknik.wiki.git)
+[planlæggning](https://github.com/sofietp03/studieteknik/wiki/planl%C3%A6gning)
  
 
 
