@@ -29,10 +29,14 @@
 
 ***
 
+### to do list 
 
 [to do list](https://github.com/sofietp03/studieteknik/projects/1)
 
 
+***
 
+### planlægning
+ 
 
 
