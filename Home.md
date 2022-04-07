@@ -49,6 +49,5 @@
 ***
 ### wireframe and mockups 
 
- 
-
+[diagrammerne](https://github.com/sofietp03/studieteknik/wiki/wireframe-and-mockups)
 
