@@ -43,6 +43,7 @@
 
 ***
 ### use case 
+[use case ](https://github.com/sofietp03/studieteknik/wiki/use-case)
 
  
 
